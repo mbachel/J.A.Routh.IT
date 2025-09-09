@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Available Services</title>
+        <link rel="stylesheet" href="BachelderStyles.css"> 
+        <link rel="icon" href="jarouthit.png">
+        <script src="javascript/jquery.js"></script>
+        <script src="javascript/isotope.pkgd.js"></script>
+        <script src="javascript/iso-grid.js"></script>
+    </head>
+    <body>
+        <header>
+            <h1>J.A. Routh IT</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="available-services.html">Available Services</a></li>
+                    <li><a href="previous-works.html">Previous Works</a></li>
+                    <li><a href="about-jason.html">About Jason</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <h1>
+                Available Services
+            </h1>
+            <section>
+                <h2>Network Setup</h2>
+                <img src="images/network-switch2.jpg" alt="A network switch">
+                <p>
+                    We provides network setup services, including, but not limited to:
+                    <!--
+                        Used a class here to put the whole list in the center. 
+                        Saw this on W3Schools at https://www.w3schools.com/howto/howto_css_center-list.asp and implemented it the way I needed it.
+                    -->
+                    <ul class="unordered-list">
+                        <li>Server setup</li>
+                        <li>Network cable setup</li>
+                        <li>Wireless Area Network (WAN) setup</li>
+                        <li>And more!</li>
+                    </ul>
+                </p>
+            </section>
+            <section>
+                <h2>Computer Setup</h2>
+                <img src="images/computer-setup2.jpg" alt="A motherboard with fan attached">
+                <p>
+                    We provide computer setup services, including, but not limited to:
+                    <ul class="unordered-list">
+                        <li>Suggesting computer parts</li>
+                        <li>Building computers</li>
+                        <li>Fixing broken computers</li>
+                        <li>And more!</li>
+                    </ul>
+                </p>
+            </section>
+            <section>
+                <h2>Other Options</h2>
+                <h3>Filters</h3>
+                <div id="filters" class="buttons">
+                    <button class="button pressed" data-filter="*">No filter</button>
+                    <button class="button" data-filter=".managed">Managed IT</button>
+                    <button class="button" data-filter=".cybersecurity">Cybersecurity</button>
+                    <button class="button" data-filter=".comms">Communications</button>
+                </div>
+                <!-- <h3>Sort</h3>
+                <div id="sort" class="buttons">
+                    <button class="button pressed" data-sort-by="nosort">No sort</button>
+                    <button class="button" data-sort-by="name">Name</button>
+                    <button class="button" data-sort-by="price">Price</button>
+                </div> -->
+                <div class="grid">
+                    <div class="grid-item managed" data-category="managed">
+                        <p class="name">Help Desk/Tech Support</p>
+                        <p class="price">$100/hr</p>
+                    </div>
+                    <div class="grid-item managed" data-category="managed">
+                        <p class="name">Network Administration</p>
+                        <p class="price">$200/hr</p>
+                    </div>
+                    <div class="grid-item managed" data-category="managed">
+                        <p class="name">Patch Management & System Updates</p>
+                        <p class="price">$50/hr</p>
+                    </div>
+                    <div class="grid-item cybersecurity" data-category="cybersecurity">
+                        <p class="name">Network Security & Firewalls</p>
+                        <p class="price">$75/hr</p>
+                    </div>
+                    <div class="grid-item cybersecurity" data-category="cybersecurity">
+                        <p class="name">Penetration Testing</p>
+                        <p class="price">$250/hr</p>
+                    </div>
+                    <div class="grid-item cybersecurity" data-category="cybersecurity">
+                        <p class="name">Security Audit</p>
+                        <p class="price">$150/hr</p>
+                    </div>
+                    <div class="grid-item comms" data-category="comms">
+                        <p class="name">Voice over Internet Protocol (VOIP)</p>
+                        <p class="price">$50/hr</p>
+                    </div>
+                    <div class="grid-item comms" data-category="comms">
+                        <p class="name">Conferencing Solutions</p>
+                        <p class="price">$75/hr</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <!--All images on the website except for the AI generated one on the homepage and icons were found at pexels.com below.-->
+            <p>
+                All stock images provided by <a href="https://www.pexels.com/">pexels.com</a><br>
+                To have an image removed, please contact website admin: <a href="mailto:mbacheld@charlotte.edu">Matthew B.</a>
+            </p>
+            <p>
+                &copy; 2025 Bachelder
+            </p>
+        </footer>
+    </body>
+</html>

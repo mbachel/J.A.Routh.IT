@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Previous Works</title>
+        <link rel="stylesheet" href="BachelderStyles.css"> 
+        <link rel="icon" href="jarouthit.png">
+        <script src="javascript/jquery.js"></script>
+        <script src="javascript/cycle2.js"></script>
+        <script src="javascript/cycle2.center.js"></script>
+        <script src="javascript/ajax.js"></script>
+    </head>
+    <body>
+        <header>
+            <h1>J.A. Routh IT</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="available-services.html">Available Services</a></li>
+                    <li><a href="previous-works.html">Previous Works</a></li>
+                    <li><a href="about-jason.html">About Jason</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <h1>Previous Works</h1>
+            <section>
+                <h2>Data Center and Networking Closet at DMCA LLC.</h2>
+                <div class="cycle-slideshow" 
+                    data-cycle-fx="scrollHorz" 
+                    data-cycle-speed="2000" 
+                    data-cycle-timeout="3500" 
+                    data-cycle-center-horz=true
+                    data-cycle-center-vert=true>
+
+                    <img src="images/network-room1.jpg" alt="A data center">
+                    <img src="images/network-room2.jpg" alt="A man plugging in network cables">
+                </div>
+                <p>
+                    Jason and his team previously worked on a Data Center and Networking Closet
+                    at DMCA LLC. This work included:
+                    <!--
+                        Used a class here to put the whole list in the center. 
+                        Saw this on W3Schools at https://www.w3schools.com/howto/howto_css_center-list.asp and implemented it the way I needed it.
+                    -->
+                    <ul class="unordered-list">
+                        <li>Setting up a highly-secure room, <br>using multiple security measures</li>
+                        <li>Installing 2 48-port network switches</li>
+                        <li>Connecting all servers and workstations to switches</li>
+                    </ul>
+                    <!--This entire address (company too) are completely fictional.-->
+                    <address>
+                        DMCA LLC. <br>
+                        Their website: <u>dmca.o.r.g</u><br>
+                        1234 DMCA Ln, <br>
+                        Copy Right Town, ZY, 65471
+                    </address>
+                </p>
+            </section>
+            <section>
+                <h2>Home Streaming Setup</h2>
+                <div class="cycle-slideshow" 
+                    data-cycle-fx="scrollHorz" 
+                    data-cycle-speed="2000" 
+                    data-cycle-timeout="3500" 
+                    data-cycle-center-horz=true
+                    data-cycle-center-vert=true>
+
+                    <img src="images/computer-1.jpg" alt="A picture of a full computer setup">
+                    <img src="images/computer-2.jpg" alt="A closeup of the full computer setup">
+                    <img src="images/computer-3.jpg" alt="A closeup of the bottom monitor of the full computer setup">
+                </div>
+                <p id="ajax">
+                </p>
+            </section>
+        </main>
+        <footer>
+            <!--All images on the website except for the AI generated one on the homepage and icons were found at pexels.com below.-->
+            <p>
+                All stock images provided by <a href="https://www.pexels.com/">pexels.com</a><br>
+                To have an image removed, please contact website admin: <a href="mailto:mbacheld@charlotte.edu">Matthew B.</a>
+            </p>
+            <p>
+                &copy; 2025 Bachelder
+            </p>
+        </footer>
+    </body>
+</html>
